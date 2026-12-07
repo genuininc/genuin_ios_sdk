@@ -1697,6 +1697,10 @@ SWIFT_CLASS("_TtC10GenuinCore10RTFeedCell")
 @property (nonatomic, weak) IBOutlet VideoThumbnailView * _Null_unspecified viewVideoThumbnail;
 - (void)awakeFromNib;
 - (void)setSelected:(BOOL)selected animated:(BOOL)animated;
+/// IMA’s html ad layer (a <code>WKWebView</code> inside <code>viewAd</code>) toggles pause on any tap it receives, and
+/// it can win the hit-test for a point inside the ad mute or play/pause control. Route such a point
+/// to the control, so a mute tap never pauses the ad.
+- (UIView * _Nullable)hitTest:(CGPoint)point withEvent:(UIEvent * _Nullable)event SWIFT_WARN_UNUSED_RESULT;
 - (void)prepareForReuse;
 - (nonnull instancetype)initWithStyle:(UITableViewCellStyle)style reuseIdentifier:(NSString * _Nullable)reuseIdentifier OBJC_DESIGNATED_INITIALIZER SWIFT_AVAILABILITY(ios,introduced=3.0);
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
@@ -3694,6 +3698,10 @@ SWIFT_CLASS("_TtC10GenuinCore10RTFeedCell")
 @property (nonatomic, weak) IBOutlet VideoThumbnailView * _Null_unspecified viewVideoThumbnail;
 - (void)awakeFromNib;
 - (void)setSelected:(BOOL)selected animated:(BOOL)animated;
+/// IMA’s html ad layer (a <code>WKWebView</code> inside <code>viewAd</code>) toggles pause on any tap it receives, and
+/// it can win the hit-test for a point inside the ad mute or play/pause control. Route such a point
+/// to the control, so a mute tap never pauses the ad.
+- (UIView * _Nullable)hitTest:(CGPoint)point withEvent:(UIEvent * _Nullable)event SWIFT_WARN_UNUSED_RESULT;
 - (void)prepareForReuse;
 - (nonnull instancetype)initWithStyle:(UITableViewCellStyle)style reuseIdentifier:(NSString * _Nullable)reuseIdentifier OBJC_DESIGNATED_INITIALIZER SWIFT_AVAILABILITY(ios,introduced=3.0);
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;

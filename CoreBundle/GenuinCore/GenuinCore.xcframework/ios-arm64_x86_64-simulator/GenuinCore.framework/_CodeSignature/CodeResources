@@ -142,7 +142,7 @@
 		</data>
 		<key>GenuinBaseViewCell.nib</key>
 		<data>
-		pCWYc57L8wE37LJfu+XmhU8Q9GM=
+		7j6xSPks50fXXBz2tc0ul9Pt58A=
 		</data>
 		<key>GenuinCore_Privacy.bundle/Info.plist</key>
 		<data>
@@ -158,7 +158,7 @@
 		</data>
 		<key>Headers/GenuinCore-Swift.h</key>
 		<data>
-		88ZQEeIHM2hGBPLePElgGynfz/I=
+		sJGyvJr83TliGG3p4/EoQf85NmE=
 		</data>
 		<key>Headers/GenuinCore-umbrella.h</key>
 		<data>
@@ -602,11 +602,11 @@
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		HSP7J6qgvp9ZE2uiN01ctOldUqc=
+		qhy31ls70qzFBP5ZN3lsWBOtA8o=
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		j6BdcmvYKAgvgfIxENx+HsjJL/8=
+		HsowtULfl+PhSeMg+YnH2QCwIbE=
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -618,15 +618,15 @@
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Gmt/HoqAxCbnHUMCYRHn95wnhZg=
+		YTNz+EVvluykeMnarxztd8GuEoo=
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		HSP7J6qgvp9ZE2uiN01ctOldUqc=
+		qhy31ls70qzFBP5ZN3lsWBOtA8o=
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		JA4rSHuyBkF9ZacPlFUCOTpZ7ZA=
+		WLO/TZw2PqHclMlTe56XnpUHiHs=
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -638,7 +638,7 @@
 		</data>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		xYr+sF1hAXoyNgl92vCgoNv3624=
+		MkNPRhHgk1JgHUrx41bsQM4zHHM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -714,7 +714,7 @@
 		</data>
 		<key>RTFeedCell.nib</key>
 		<data>
-		7LQykaR4VoDikxSqEDgnTy/KoHw=
+		XYsrQw58hB93FxcDZjJsGnz8gVQ=
 		</data>
 		<key>SDKEndOfFeedCell.nib</key>
 		<data>
@@ -1202,7 +1202,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VyTiTk0ee0UbJB1ANI3OHBct0+eBJbeVPKSfo4BtJQc=
+			KT1PWg3bJyjrH9Z8VudgLmcEB3N6Y7bHHofUCRiAB4I=
 			</data>
 		</dict>
 		<key>GenuinCore_Privacy.bundle/Info.plist</key>
@@ -1230,7 +1230,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Jk6a/Au6KRqwjHitzu67jOyi5d4M4bKTkOARhNI6txE=
+			5JMKpB5MJUr3RcFWkTATwPYbmgCagGlZ7WRNbpBhBls=
 			</data>
 		</dict>
 		<key>Headers/GenuinCore-umbrella.h</key>
@@ -2000,14 +2000,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5mpo+0SF52/YwslyohoK6e1jhwYVP68FPrRYlYEcLZs=
+			db/F4lgejEz5aqxv0n5LcQJ89djPq6tKr+1qVgGDaDE=
 			</data>
 		</dict>
 		<key>Modules/GenuinCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dI/Pki8cRE1Hp1nDnkQWYnqDL2xMNU2yJicCjZerEcU=
+			32geeMcL1rYPyYbuygsrXxe0TBcC0l/jnnMWoOhRqzo=
 			</data>
 		</dict>
 		<key>Modules/GenuinCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -2028,21 +2028,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rcK+zEfu8uNfg4rypCIyvEJP2XCuZgvFpsUnDtgz/Vo=
+			M+H8TYkrvjsBUEHnwyFegg87ZqVzb+FqU9eE8pYNR1g=
 			</data>
 		</dict>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5mpo+0SF52/YwslyohoK6e1jhwYVP68FPrRYlYEcLZs=
+			db/F4lgejEz5aqxv0n5LcQJ89djPq6tKr+1qVgGDaDE=
 			</data>
 		</dict>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rSvpSFmPw07Yvgmtsv2iB3BUGjPUjDtv4q5a84eieCY=
+			5eCgZc4LPDCVrjYWwyTjtbnORoRQiA2HzoasLzQqEso=
 			</data>
 		</dict>
 		<key>Modules/GenuinCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -2063,7 +2063,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WiQ2RbKBWtv4MG27beSWxC+Ew/9ohyxOUOtt2unbRVI=
+			fKdwbWJjNgiUzLE8+KFUSZ1p/zvMJ+qq/lqX/kV+GS0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -2196,7 +2196,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Adhmxp34YLUzna+2Ssak4SZkShAKZvYjQM22w3d5PzY=
+			yCC4t76kxdE3qD+kPf/+N6TycExM2nzHiV92XZlN4rM=
 			</data>
 		</dict>
 		<key>SDKEndOfFeedCell.nib</key>

@@ -751,6 +751,9 @@ extension BaseView {
 }
 @_spi(GenuinInternal) @objc final public class BGAdsManager : ObjectiveC.NSObject {
   @_spi(GenuinInternal) weak final public var delegate: (any BGAdsManagerDelegate)?
+  @_spi(GenuinInternal) final public var isAdPlaybackChangedFromAdUI: Swift.Bool {
+    get
+  }
   @_spi(GenuinInternal) final public var adBreakCueTimes: [Foundation.TimeInterval] {
     get
   }
@@ -791,6 +794,12 @@ extension BaseView {
   @_spi(GenuinInternal) final public var currentAdSlot: BGAdSlot? {
     @_spi(GenuinInternal) get
   }
+  @_spi(GenuinInternal) final public var isRequestingIMAAd: Swift.Bool {
+    @_spi(GenuinInternal) get
+  }
+  @_spi(GenuinInternal) final public var hasIMAPreroll: Swift.Bool {
+    @_spi(GenuinInternal) get
+  }
   @_spi(GenuinInternal) final public var isGAMAdShowing: Swift.Bool {
     @_spi(GenuinInternal) get
   }
@@ -803,6 +812,7 @@ extension BaseView {
   @_spi(GenuinInternal) final public func requestAds(adBreaks: [BGAdBreak])
   @_spi(GenuinInternal) final public func startAdManager()
   @_spi(GenuinInternal) final public func pauseAdManager()
+  @_spi(GenuinInternal) final public func pauseVideoAd()
   @_spi(GenuinInternal) final public func resumeAdManager()
   @_spi(GenuinInternal) final public func destroyAdsManager()
   @_spi(GenuinInternal) final public func removeAdsManager()
@@ -824,6 +834,15 @@ extension BaseView {
     @_spi(GenuinInternal) get
   }
   @_spi(GenuinInternal) final public var isAdPlaying: Swift.Bool {
+    @_spi(GenuinInternal) get
+  }
+  @_spi(GenuinInternal) final public var isVideoAdPaused: Swift.Bool {
+    @_spi(GenuinInternal) get
+  }
+  @_spi(GenuinInternal) final public var isVideoAdStarting: Swift.Bool {
+    @_spi(GenuinInternal) get
+  }
+  @_spi(GenuinInternal) final public var isIMAAdPendingStart: Swift.Bool {
     @_spi(GenuinInternal) get
   }
   @_spi(GenuinInternal) final public var hasLoadedVideoAd: Swift.Bool {
@@ -2147,6 +2166,9 @@ public class VideoDetails {
     @_spi(GenuinInternal) get
   }
   @_spi(GenuinInternal) final public var isPaused: Swift.Bool {
+    @_spi(GenuinInternal) get
+  }
+  @_spi(GenuinInternal) final public var isPauseRequested: Swift.Bool {
     @_spi(GenuinInternal) get
   }
   @_spi(GenuinInternal) final public var canSkip: Swift.Bool {
@@ -8707,6 +8729,8 @@ public typealias AFResult<Success> = Swift.Result<Success, AFError>
   @_spi(GenuinInternal) func pauseVideoAccessibility(_ fromPlaybackSource: FromPlaybackSource)
   @_spi(GenuinInternal) func requestDataForIHCTA(attributes: BGAttributes, videoId: Swift.String)
   @_spi(GenuinInternal) func descTapped(videoId: Swift.String, extraParams: [Swift.String : Any])
+  @_spi(GenuinInternal) func videoAdPlaybackChangedByUser(isPlaying: Swift.Bool)
+  @_spi(GenuinInternal) var isPlaybackPaused: Swift.Bool { get }
 }
 @_spi(GenuinInternal) @objc @_inheritsConvenienceInitializers @_Concurrency.MainActor @preconcurrency public class RTFeedCell : UIKit.UITableViewCell {
   @_spi(GenuinInternal) @objc @IBOutlet @_Concurrency.MainActor @preconcurrency weak public var viewPlayer: GenuinVideoView!
@@ -8727,6 +8751,7 @@ public typealias AFResult<Success> = Swift.Result<Success, AFError>
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency @objc override dynamic public func awakeFromNib()
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency @objc override dynamic public func setSelected(_ selected: Swift.Bool, animated: Swift.Bool)
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func removeAllAnimations()
+  @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency @objc override dynamic public func hitTest(_ point: CoreFoundation.CGPoint, with event: UIKit.UIEvent?) -> UIKit.UIView?
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency @objc override dynamic public func prepareForReuse()
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func handleCommentCreated(videoId: Swift.String)
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func directlyShowLinkout()
@@ -8763,6 +8788,7 @@ public typealias AFResult<Success> = Swift.Result<Success, AFError>
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func isVideoAdLoaded() -> Swift.Bool
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func getAdPlayingStatus() -> Swift.Bool
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func pauseAdManager()
+  @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func pauseAdManagerOnScrollAway()
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func restartAdsForReplay()
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func startAdManager()
   @_spi(GenuinInternal) @_Concurrency.MainActor @preconcurrency public func isAdViewOnScreen() -> Swift.Bool

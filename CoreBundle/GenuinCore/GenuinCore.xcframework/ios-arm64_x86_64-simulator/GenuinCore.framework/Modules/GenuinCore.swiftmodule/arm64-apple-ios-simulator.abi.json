@@ -28253,6 +28253,62 @@
           },
           {
             "kind": "Var",
+            "name": "isAdPlaybackChangedFromAdUI",
+            "printedName": "isAdPlaybackChangedFromAdUI",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore12BGAdsManagerC023isAdPlaybackChangedFromF2UISbvp",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC023isAdPlaybackChangedFromF2UISbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore12BGAdsManagerC023isAdPlaybackChangedFromF2UISbvg",
+                "mangledName": "$s10GenuinCore12BGAdsManagerC023isAdPlaybackChangedFromF2UISbvg",
+                "moduleName": "GenuinCore",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "adBreakCueTimes",
             "printedName": "adBreakCueTimes",
             "children": [
@@ -29196,6 +29252,108 @@
           },
           {
             "kind": "Var",
+            "name": "isRequestingIMAAd",
+            "printedName": "isRequestingIMAAd",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore12BGAdsManagerC17isRequestingIMAAdSbvp",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC17isRequestingIMAAdSbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore12BGAdsManagerC17isRequestingIMAAdSbvg",
+                "mangledName": "$s10GenuinCore12BGAdsManagerC17isRequestingIMAAdSbvg",
+                "moduleName": "GenuinCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hasIMAPreroll",
+            "printedName": "hasIMAPreroll",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore12BGAdsManagerC13hasIMAPrerollSbvp",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC13hasIMAPrerollSbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore12BGAdsManagerC13hasIMAPrerollSbvg",
+                "mangledName": "$s10GenuinCore12BGAdsManagerC13hasIMAPrerollSbvg",
+                "moduleName": "GenuinCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "isGAMAdShowing",
             "printedName": "isGAMAdShowing",
             "children": [
@@ -29466,6 +29624,31 @@
             "declAttributes": [
               "Final",
               "AccessControl"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pauseVideoAd",
+            "printedName": "pauseVideoAd()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10GenuinCore12BGAdsManagerC12pauseVideoAdyyF",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC12pauseVideoAdyyF",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
             ],
             "spi_group_names": [
               "GenuinInternal"
@@ -29930,6 +30113,159 @@
                 "declKind": "Accessor",
                 "usr": "s:10GenuinCore12BGAdsManagerC11isAdPlayingSbvg",
                 "mangledName": "$s10GenuinCore12BGAdsManagerC11isAdPlayingSbvg",
+                "moduleName": "GenuinCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isVideoAdPaused",
+            "printedName": "isVideoAdPaused",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore12BGAdsManagerC15isVideoAdPausedSbvp",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC15isVideoAdPausedSbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore12BGAdsManagerC15isVideoAdPausedSbvg",
+                "mangledName": "$s10GenuinCore12BGAdsManagerC15isVideoAdPausedSbvg",
+                "moduleName": "GenuinCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isVideoAdStarting",
+            "printedName": "isVideoAdStarting",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore12BGAdsManagerC17isVideoAdStartingSbvp",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC17isVideoAdStartingSbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore12BGAdsManagerC17isVideoAdStartingSbvg",
+                "mangledName": "$s10GenuinCore12BGAdsManagerC17isVideoAdStartingSbvg",
+                "moduleName": "GenuinCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isIMAAdPendingStart",
+            "printedName": "isIMAAdPendingStart",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore12BGAdsManagerC19isIMAAdPendingStartSbvp",
+            "mangledName": "$s10GenuinCore12BGAdsManagerC19isIMAAdPendingStartSbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore12BGAdsManagerC19isIMAAdPendingStartSbvg",
+                "mangledName": "$s10GenuinCore12BGAdsManagerC19isIMAAdPendingStartSbvg",
                 "moduleName": "GenuinCore",
                 "declAttributes": [
                   "Final"
@@ -104208,6 +104544,57 @@
                 "declKind": "Accessor",
                 "usr": "s:10GenuinCore17BGPrebidVideoSlotC8isPausedSbvg",
                 "mangledName": "$s10GenuinCore17BGPrebidVideoSlotC8isPausedSbvg",
+                "moduleName": "GenuinCore",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isPauseRequested",
+            "printedName": "isPauseRequested",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore17BGPrebidVideoSlotC16isPauseRequestedSbvp",
+            "mangledName": "$s10GenuinCore17BGPrebidVideoSlotC16isPauseRequestedSbvp",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore17BGPrebidVideoSlotC16isPauseRequestedSbvg",
+                "mangledName": "$s10GenuinCore17BGPrebidVideoSlotC16isPauseRequestedSbvg",
                 "moduleName": "GenuinCore",
                 "declAttributes": [
                   "Final"
@@ -324377,6 +324764,13 @@
       },
       {
         "kind": "Import",
+        "name": "MaterialComponents.MaterialActivityIndicator",
+        "printedName": "MaterialComponents.MaterialActivityIndicator",
+        "declKind": "Import",
+        "moduleName": "GenuinCore"
+      },
+      {
+        "kind": "Import",
         "name": "AVKit",
         "printedName": "AVKit",
         "declKind": "Import",
@@ -326566,6 +326960,90 @@
             ],
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "videoAdPlaybackChangedByUser",
+            "printedName": "videoAdPlaybackChangedByUser(isPlaying:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10GenuinCore18RTFeedCellDelegateP28videoAdPlaybackChangedByUser9isPlayingySb_tF",
+            "mangledName": "$s10GenuinCore18RTFeedCellDelegateP28videoAdPlaybackChangedByUser9isPlayingySb_tF",
+            "moduleName": "GenuinCore",
+            "genericSig": "<τ_0_0 where τ_0_0 : GenuinCore.RTFeedCellDelegate>",
+            "sugared_genericSig": "<Self where Self : GenuinCore.RTFeedCellDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "isPlaybackPaused",
+            "printedName": "isPlaybackPaused",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10GenuinCore18RTFeedCellDelegateP16isPlaybackPausedSbvp",
+            "mangledName": "$s10GenuinCore18RTFeedCellDelegateP16isPlaybackPausedSbvp",
+            "moduleName": "GenuinCore",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10GenuinCore18RTFeedCellDelegateP16isPlaybackPausedSbvg",
+                "mangledName": "$s10GenuinCore18RTFeedCellDelegateP16isPlaybackPausedSbvg",
+                "moduleName": "GenuinCore",
+                "genericSig": "<τ_0_0 where τ_0_0 : GenuinCore.RTFeedCellDelegate>",
+                "sugared_genericSig": "<Self where Self : GenuinCore.RTFeedCellDelegate>",
+                "protocolReq": true,
+                "spi_group_names": [
+                  "GenuinInternal"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Protocol",
@@ -328471,6 +328949,66 @@
           },
           {
             "kind": "Function",
+            "name": "hitTest",
+            "printedName": "hitTest(_:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGPoint",
+                "printedName": "CoreFoundation.CGPoint",
+                "usr": "c:@S@CGPoint"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIEvent?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIEvent",
+                    "printedName": "UIKit.UIEvent",
+                    "usr": "c:objc(cs)UIEvent"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@GenuinCore@objc(cs)RTFeedCell(im)hitTest:withEvent:",
+            "mangledName": "$s10GenuinCore10RTFeedCellC7hitTest_4withSo6UIViewCSgSo7CGPointV_So7UIEventCSgtF",
+            "moduleName": "GenuinCore",
+            "overriding": true,
+            "objc_name": "hitTest:withEvent:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "prepareForReuse",
             "printedName": "prepareForReuse()",
             "children": [
@@ -329738,6 +330276,33 @@
               "Preconcurrency",
               "Custom",
               "AccessControl"
+            ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "GenuinInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pauseAdManagerOnScrollAway",
+            "printedName": "pauseAdManagerOnScrollAway()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10GenuinCore10RTFeedCellC26pauseAdManagerOnScrollAwayyyF",
+            "mangledName": "$s10GenuinCore10RTFeedCellC26pauseAdManagerOnScrollAwayyyF",
+            "moduleName": "GenuinCore",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
             ],
             "isFromExtension": true,
             "spi_group_names": [
@@ -397668,210 +398233,266 @@
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 9727,
+      "offset": 9845,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9984,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10190,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10225,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10461,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10706,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11087,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11291,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11399,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "Array",
-      "offset": 9972,
+      "offset": 11644,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 10126,
+      "offset": 11798,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 10235,
+      "offset": 11907,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "Array",
-      "offset": 10361,
+      "offset": 12033,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "Dictionary",
-      "offset": 10918,
+      "offset": 12590,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "Array",
-      "offset": 11046,
+      "offset": 12718,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11142,
+      "offset": 12814,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11171,
+      "offset": 12843,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 11274,
+      "offset": 12946,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "Array",
-      "offset": 11412,
+      "offset": 13084,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 11590,
+      "offset": 13262,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11913,
+      "offset": 13585,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 12126,
+      "offset": 13798,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 12467,
+      "offset": 14139,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 12580,
+      "offset": 14252,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 12847,
+      "offset": 14519,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "StringLiteral",
-      "offset": 12964,
+      "offset": 14636,
       "length": 6,
       "value": "\"mute\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "StringLiteral",
-      "offset": 12986,
+      "offset": 14658,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "StringLiteral",
-      "offset": 12994,
+      "offset": 14666,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 13000,
+      "offset": 14672,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 13004,
+      "offset": 14676,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 13065,
+      "offset": 14737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 13126,
+      "offset": 14798,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 13409,
+      "offset": 15081,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 14658,
+      "offset": 16330,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14870,
+      "offset": 16542,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 18173,
+      "offset": 21414,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 44178,
+      "offset": 50300,
       "length": 3,
       "value": "140"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Others\/BGAdsManager.swift",
       "kind": "Array",
-      "offset": 46841,
+      "offset": 52963,
       "length": 165,
       "value": "[\"GADBannerViewDelegate\", \"GADAdLoaderDelegate\", \"GADNativeAdLoaderDelegate\", \"GADNativeAdDelegate\", \"GADVideoControllerDelegate\"]"
     },
@@ -403842,763 +404463,770 @@
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 40174,
+      "offset": 40344,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 47567,
+      "offset": 47737,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "Dictionary",
-      "offset": 92986,
+      "offset": 94946,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 102637,
+      "offset": 104597,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 104220,
+      "offset": 106180,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 109489,
+      "offset": 111449,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 116017,
+      "offset": 117977,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 117895,
+      "offset": 119855,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 131184,
+      "offset": 133144,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 132114,
+      "offset": 134074,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 132150,
+      "offset": 134110,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomViews\/GenuinBaseView.swift",
       "kind": "BooleanLiteral",
-      "offset": 137959,
+      "offset": 140323,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 1828,
+      "offset": 2065,
       "length": 20,
       "value": "\"GenuinBaseViewCell\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 4757,
+      "offset": 4994,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 8067,
+      "offset": 8786,
       "length": 2,
       "value": "56"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 8227,
+      "offset": 8946,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 8271,
+      "offset": 8990,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 8393,
+      "offset": 9112,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 8671,
+      "offset": 9390,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 15020,
+      "offset": 15882,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 19643,
+      "offset": 20505,
       "length": 4,
       "value": "-104"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 19731,
+      "offset": 20593,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 19920,
+      "offset": 20782,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 19966,
+      "offset": 20828,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 20135,
+      "offset": 20997,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 20352,
+      "offset": 21214,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 20419,
+      "offset": 21281,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 20475,
+      "offset": 21337,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 20536,
+      "offset": 21398,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 20610,
+      "offset": 21472,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 20942,
+      "offset": 21804,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 21186,
+      "offset": 22048,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 21728,
+      "offset": 22590,
       "length": 4,
       "value": "2002"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 21821,
+      "offset": 22683,
       "length": 24,
       "value": "\"Error in image url :: \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 21898,
+      "offset": 22760,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 22034,
+      "offset": 22896,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "Array",
-      "offset": 22242,
+      "offset": 23104,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 22389,
+      "offset": 23251,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 22609,
+      "offset": 23471,
       "length": 4,
       "value": "2002"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 22698,
+      "offset": 23560,
       "length": 24,
       "value": "\"Error in image url :: \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 22775,
+      "offset": 23637,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 22907,
+      "offset": 23769,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 23116,
+      "offset": 23978,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 23466,
+      "offset": 24328,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 23470,
+      "offset": 24332,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 23502,
+      "offset": 24364,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 23506,
+      "offset": 24368,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 23537,
+      "offset": 24399,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 23541,
+      "offset": 24403,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "Array",
-      "offset": 23988,
+      "offset": 24850,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 24338,
+      "offset": 25200,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 24570,
+      "offset": 25432,
       "length": 4,
       "value": "2002"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 24673,
+      "offset": 25535,
       "length": 24,
       "value": "\"Error in image url :: \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 24750,
+      "offset": 25612,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 25201,
+      "offset": 26063,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 25285,
+      "offset": 26147,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 25689,
+      "offset": 26551,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 25696,
+      "offset": 26558,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 26566,
+      "offset": 27428,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 26624,
+      "offset": 27486,
       "length": 9,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 26632,
+      "offset": 27494,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 26807,
+      "offset": 27669,
       "length": 13,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 26819,
+      "offset": 27681,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 27152,
+      "offset": 28014,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 28192,
+      "offset": 29054,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 28308,
+      "offset": 29170,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 28540,
+      "offset": 29402,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 29008,
+      "offset": 29870,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 29097,
+      "offset": 29959,
       "length": 6,
       "value": "1000.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 29267,
+      "offset": 30129,
       "length": 6,
       "value": "1000.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 29397,
+      "offset": 30259,
       "length": 10,
       "value": "\"duration\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 29571,
+      "offset": 30433,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 29641,
+      "offset": 30503,
       "length": 7,
       "value": "\" • \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 29891,
+      "offset": 30753,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30233,
+      "offset": 31095,
       "length": 83,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30253,
+      "offset": 31115,
       "length": 1,
       "value": "\" \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30312,
+      "offset": 31174,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30315,
+      "offset": 31177,
       "length": 32,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30405,
+      "offset": 31267,
       "length": 84,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30425,
+      "offset": 31287,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30485,
+      "offset": 31347,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "StringLiteral",
-      "offset": 30488,
+      "offset": 31350,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 30857,
+      "offset": 31719,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 30981,
+      "offset": 31843,
       "length": 4,
       "value": "0.25"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "FloatLiteral",
-      "offset": 31067,
+      "offset": 31929,
       "length": 4,
       "value": "0.35"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 31123,
+      "offset": 31985,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 31175,
+      "offset": 32037,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 31243,
+      "offset": 32105,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 31769,
+      "offset": 32631,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 31858,
+      "offset": 32720,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32201,
+      "offset": 33063,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32328,
+      "offset": 33190,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32425,
+      "offset": 33287,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32580,
+      "offset": 33442,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32701,
+      "offset": 33563,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32755,
+      "offset": 33617,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32809,
+      "offset": 33671,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32858,
+      "offset": 33720,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 32905,
+      "offset": 33767,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 34370,
+      "offset": 35232,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 36248,
+      "offset": 37110,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 36277,
+      "offset": 37139,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 37716,
+      "offset": 38578,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 63084,
+      "offset": 64757,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 84687,
+      "offset": 82622,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 91293,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 109491,
+      "offset": 116097,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 138242,
+      "offset": 144848,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 139709,
+      "offset": 146315,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UICollectionViewCell\/GenuinBaseViewCell\/GenuinBaseViewCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 141791,
+      "offset": 148397,
       "length": 5,
       "value": "false"
     },
@@ -406896,7 +407524,7 @@
       "kind": "StringLiteral",
       "offset": 10415,
       "length": 8,
-      "value": "\"2.1.11\""
+      "value": "\"2.1.12\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/Constants\/KeyConstants.swift",
@@ -421335,210 +421963,224 @@
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "StringLiteral",
-      "offset": 8887,
+      "offset": 9349,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 8923,
+      "offset": 9385,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13256,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 13396,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 12158,
+      "offset": 13581,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "FloatLiteral",
-      "offset": 12200,
+      "offset": 13623,
       "length": 4,
       "value": "32.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 12309,
+      "offset": 13732,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 12367,
+      "offset": 13790,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 12473,
+      "offset": 13896,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "StringLiteral",
-      "offset": 47735,
+      "offset": 50547,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 48149,
+      "offset": 50961,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "FloatLiteral",
-      "offset": 48230,
+      "offset": 51042,
       "length": 6,
       "value": "1000.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "FloatLiteral",
-      "offset": 48376,
+      "offset": 51188,
       "length": 6,
       "value": "1000.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "StringLiteral",
-      "offset": 48483,
+      "offset": 51295,
       "length": 10,
       "value": "\"duration\""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 48641,
+      "offset": 51453,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "StringLiteral",
-      "offset": 48703,
+      "offset": 51515,
       "length": 7,
       "value": "\" • \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 48856,
+      "offset": 51668,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "StringLiteral",
-      "offset": 48948,
+      "offset": 51760,
       "length": 3,
       "value": "\" \""
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "FloatLiteral",
-      "offset": 49142,
+      "offset": 51954,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 49236,
+      "offset": 52048,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 66755,
+      "offset": 69567,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 68328,
+      "offset": 71140,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 69339,
+      "offset": 72151,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 90580,
+      "offset": 93392,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 100610,
+      "offset": 103422,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 130262,
+      "offset": 135481,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 142501,
+      "offset": 148024,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 142565,
+      "offset": 148088,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 142626,
+      "offset": 148149,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 142730,
+      "offset": 148253,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "FloatLiteral",
-      "offset": 142797,
+      "offset": 148320,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/CustomCells\/UITableViewCell\/FeedCell\/RTFeedCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 146495,
+      "offset": 152250,
       "length": 5,
       "value": "false"
     },
@@ -421811,175 +422453,175 @@
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 64997,
+      "offset": 65534,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 81900,
+      "offset": 82437,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 82599,
+      "offset": 83136,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 90135,
+      "offset": 90672,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 90166,
+      "offset": 90703,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 90194,
+      "offset": 90731,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 90230,
+      "offset": 90767,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 104650,
+      "offset": 105187,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 109550,
+      "offset": 110099,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 213933,
+      "offset": 214693,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "Dictionary",
-      "offset": 225669,
+      "offset": 226429,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 285893,
+      "offset": 286922,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 287346,
+      "offset": 288375,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 289691,
+      "offset": 290720,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 324667,
+      "offset": 325696,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 326950,
+      "offset": 327979,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 327014,
+      "offset": 328043,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 327075,
+      "offset": 328104,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 327189,
+      "offset": 328218,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 327261,
+      "offset": 328290,
       "length": 3,
       "value": "2.0"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 354541,
+      "offset": 355895,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 364884,
+      "offset": 366238,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 380008,
+      "offset": 381628,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 383635,
+      "offset": 385255,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ashishkakkad\/Documents\/AshishKakkad\/Projects\/genuin_ios_sdk_codebase\/GenuinCore\/Classes\/ViewControllers\/FeedViewController\/SDKFeedViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 393817,
+      "offset": 395437,
       "length": 5,
       "value": "false"
     },
